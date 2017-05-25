@@ -7,5 +7,5 @@ TODO: Add a picture of the whole system here.
 Blah blah...
 
 * [K'NEX Assembly](K'NEX-Assembly)
-* [Hookup Guide](LinkToHookupGuidePage)
-* [Control System](LinkToControlSystemPage)
+* [Hookup Guide](Hookup-Guide)
+* [Control System](Control-System)
