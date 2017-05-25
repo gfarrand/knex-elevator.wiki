@@ -6,6 +6,6 @@ TODO: Add a picture of the whole system here.
 # TODO - Links
 Blah blah...
 
-* [K'NEX Assembly](LinkToKnexAssemblyPage)
+* [K'NEX Assembly](K'NEX-Assembly)
 * [Hookup Guide](LinkToHookupGuidePage)
 * [Control System](LinkToControlSystemPage)
